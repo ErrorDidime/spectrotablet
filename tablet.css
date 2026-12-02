@@ -198,32 +198,27 @@
   width: 58px;
   height: 58px;
   border-radius: 16px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-size: 25px;
+  overflow: hidden;
+  background-color: #1e1e26;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45);
   margin-bottom: 5px;
 }
 
-.icon-photos { background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%); }
-.icon-spotify { background: #1db954; }
-.icon-weather { background: linear-gradient(135deg, #38bdf8 0%, #2563eb 100%); }
-.icon-bank { background: linear-gradient(135deg, #f59e0b 0%, #b45309 100%); }
-.icon-wholesale { background: linear-gradient(135deg, #4ade80 0%, #15803d 100%); }
-.icon-justeat { background: linear-gradient(135deg, #fb923c 0%, #ea580c 100%); }
-.icon-sudoku { background: linear-gradient(135deg, #818cf8 0%, #4f46e5 100%); }
-.icon-contacts { background: linear-gradient(135deg, #647dee 0%, #7f53ac 100%); }
-.icon-sms { background: linear-gradient(135deg, #34d399 0%, #059669 100%); }
-.icon-notes { background: linear-gradient(135deg, #f6d365 0%, #fda085 100%); }
-.icon-mail { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
-.icon-stardew {
-  background-color: #3b82f6;
-  background-image: url("https://s3-new.macosicons.com/macosicons/parse/Stardew_Valley_0NvLFF9K6X_lowResPng-04272353fb.png");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
+.icon-photos { background-image: url("https://play-lh.googleusercontent.com/hfONpgDb3YGBhip8BtILbu6MlNoEVYFYzx1gSaYmgkpgKBMEm61AF8TR-adkIRaTGLQupi5pHTxKHRQ9252zXg"); }
+.icon-spotify { background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Spotify_App_Logo.svg/960px-Spotify_App_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"); }
+.icon-weather { background-image: url("https://play-lh.googleusercontent.com/vfqNczQI4RdQTIc7c3JjJ6KhUKceYe2vh7B7VXNRqMgyDcwzXWPt8PgxEhEfjgdowGug_J5IEB0Y2jj2YNTs"); }
+.icon-bank { background-image: url("https://play-lh.googleusercontent.com/9Agn2TZHIyOR4GGB4LcOU4VXwE2OcK47qwGY8XPZXz4u55ehNfpGuEBeNq_cbvH0z5A"); }
+.icon-wholesale { background-image: url("https://cdn.shopify.com/app-store/listing_images/0f3a66818e58398375ef723f28c7656f/icon/CJzLrZ2CyJUDEAE=.png"); }
+.icon-justeat { background-image: url("https://play-lh.googleusercontent.com/YnnNRQzKgqtK-oM7-2elWCOCnKRhUhIxVceLJ9K-x9CnTvuedWh2oRMqrTy3gyafYwB8D_G_4npLM76aTPzY"); }
+.icon-sudoku { background-image: url("https://play-lh.googleusercontent.com/87oiQzyyM5Ss3a8QnB-LEUce4anR6-yvfcntSX_IoGMeYLCH7SD36-FKj7Lv8B_4EWkxROi_PXhPjiyPH0wPcQ"); }
+.icon-stardew { background-image: url("https://m.media-amazon.com/images/I/41MWR3VC1cL.png"); }
+.icon-contacts { background-image: url("https://img.samsungapps.com/productNew/000008947582/ENG/IconImage_20260528090427798_NEW_WAP_ICON_512_512.png"); }
+.icon-sms { background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd9rtSBvGXgEPLuaktjReqk_xwTSvzjBd0_JZDJwfwD99XCH5DnSbCkAs&s=10"); }
+.icon-notes { background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7QtUc35WjV0GJfIKBQ8npc5m6js439GCxMR4dlAdedg&s=10"); }
+.icon-mail { background-image: url("https://cdn.aptoide.com/imgs/e/c/e/eceef03de74d716d1da2a846aa1b5824_icon.png"); }
 
 .rpg-app-label {
   font-size: 11px;
@@ -241,6 +236,7 @@
   background: rgba(18, 18, 24, 0.62);
   border: 1px solid rgba(255, 255, 255, 0.16);
   display: flex;
+  flex-direction: row;
   justify-content: space-between;
   align-items: center;
 }
@@ -250,25 +246,34 @@
   flex-direction: column;
   align-items: center;
   width: 76px;
+  flex: 0 0 76px;
   cursor: pointer;
+  box-sizing: border-box;
 }
 
 .rpg-dock-box {
   width: 54px;
   height: 54px;
+  flex: 0 0 54px;
   border-radius: 15px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-size: 24px;
+  overflow: hidden;
+  background-color: #1e1e26;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   box-shadow: 0 5px 12px rgba(0, 0, 0, 0.4);
   margin-bottom: 4px;
+  box-sizing: border-box;
 }
 
 .rpg-dock-label {
   font-size: 10.5px;
   font-weight: 600;
+  line-height: 1.2;
   color: #ffffff;
+  text-align: center;
+  white-space: nowrap;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85);
 }
 
 /* --- ZDJĘCIA --- */
@@ -319,12 +324,12 @@
   background-repeat: no-repeat;
 }
 
-.p-pic-1 { background-image: url("https://i.pinimg.com/736x/a6/84/64/a684640778163312f3903d18f8b8fd9b.jpg"); }
-.p-pic-2 { background-image: url("https://i.pinimg.com/736x/a6/84/64/a684640778163312f3903d18f8b8fd9b.jpg"); }
-.p-pic-3 { background-image: url("https://i.pinimg.com/736x/a6/84/64/a684640778163312f3903d18f8b8fd9b.jpg"); }
-.p-pic-4 { background-image: url("https://i.pinimg.com/736x/a6/84/64/a684640778163312f3903d18f8b8fd9b.jpg"); }
-.p-pic-5 { background-image: url("https://i.pinimg.com/736x/a6/84/64/a684640778163312f3903d18f8b8fd9b.jpg"); }
-.p-pic-6 { background-image: url("https://i.pinimg.com/736x/a6/84/64/a684640778163312f3903d18f8b8fd9b.jpg"); }
+.p-pic-1 { background-image: url("https://i.imgur.com/86oTJqq.jpeg"); }
+.p-pic-2 { background-image: url("https://i.imgur.com/9jste2z.jpeg"); }
+.p-pic-3 { background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCJb91h67RwvhAP1v2P2xudMq6-8ltGuxt07JeJ6dE8xqkv0F5"); }
+.p-pic-4 { background-image: url("https://i.imgur.com/ugXkGBE.jpeg"); }
+.p-pic-5 { background-image: url("https://i.imgur.com/zXPHaP0.jpeg"); }
+.p-pic-6 { background-image: url("https://2img.net/i.imgur.com/EsBAf3K.jpeg"); }
 .p-pic-7 { background-image: url("https://i.pinimg.com/736x/64/a7/e6/64a7e6bb508541ef07e7ef7481c9cb53.jpg"); }
 .p-pic-8 { background-image: url("https://i.imgur.com/W4ZkIzh.jpeg"); }
 .p-pic-9 { background-image: url("https://i.imgur.com/hIkLi2y.jpeg"); }
@@ -332,10 +337,10 @@
 .p-pic-11 { background-image: url("https://i.pinimg.com/1200x/0f/d0/86/0fd086bc2129963dfe6062dda7f9da13.jpg"); }
 .p-pic-12 { background-image: url("https://i.pinimg.com/736x/a2/fd/be/a2fdbe06a65bdaaea755fcd71b71bbb1.jpg"); }
 .p-pic-13 { background-image: url("https://i.pinimg.com/736x/2c/18/09/2c180954bcf1fa8668151a3f89c5fd82.jpg"); }
-.p-pic-14 { background-image: url("https://i.pinimg.com/736x/a6/84/64/a684640778163312f3903d18f8b8fd9b.jpg"); }
-.p-pic-15 { background-image: url("https://i.pinimg.com/736x/a6/84/64/a684640778163312f3903d18f8b8fd9b.jpg"); }
-.p-pic-16 { background-image: url("https://i.pinimg.com/736x/a6/84/64/a684640778163312f3903d18f8b8fd9b.jpg"); }
-.p-pic-17 { background-image: url("https://i.pinimg.com/736x/a6/84/64/a684640778163312f3903d18f8b8fd9b.jpg"); }
+.p-pic-14 { background-image: url("https://i.pinimg.com/1200x/6f/76/79/6f7679315ae8f62706c1906edddf7a50.jpg"); }
+.p-pic-15 { background-image: url("https://i.pinimg.com/736x/4a/7e/fe/4a7efe62bca036376f201c9aa65d636d.jpg"); }
+.p-pic-16 { background-image: url("https://i.imgur.com/6OTGTBE.jpeg"); }
+.p-pic-17 { background-image: url("https://i.pinimg.com/1200x/38/17/3c/38173c41b099158614a0f7bddc72dbe4.jpg"); }
 .p-pic-18 { background-image: url("https://i.imgur.com/IK4Xqxr.png"); }
 .p-pic-19 { background-image: url("https://i.imgur.com/6TJ2SXh.png"); }
 
@@ -677,6 +682,8 @@
 .sp-song-wrap {
   display: flex;
   flex-direction: column;
+  min-width: 0;
+  padding-right: 10px;
 }
 
 .sp-song {
@@ -692,12 +699,24 @@
 .sp-time {
   font-size: 12px;
   color: #b3b3b3;
+  flex: 0 0 auto;
 }
 
 #tr-1:checked ~ .sp-list .tr-row-1,
 #tr-2:checked ~ .sp-list .tr-row-2,
 #tr-3:checked ~ .sp-list .tr-row-3,
-#tr-4:checked ~ .sp-list .tr-row-4 {
+#tr-4:checked ~ .sp-list .tr-row-4,
+#tr-5:checked ~ .sp-list .tr-row-5,
+#tr-6:checked ~ .sp-list .tr-row-6,
+#tr-7:checked ~ .sp-list .tr-row-7,
+#tr-8:checked ~ .sp-list .tr-row-8,
+#tr-9:checked ~ .sp-list .tr-row-9,
+#tr-10:checked ~ .sp-list .tr-row-10,
+#tr-11:checked ~ .sp-list .tr-row-11,
+#tr-12:checked ~ .sp-list .tr-row-12,
+#tr-13:checked ~ .sp-list .tr-row-13,
+#tr-14:checked ~ .sp-list .tr-row-14,
+#tr-15:checked ~ .sp-list .tr-row-15 {
   background: rgba(29, 185, 84, 0.16);
   border: 1px solid rgba(29, 185, 84, 0.45);
 }
@@ -706,17 +725,50 @@
 #tr-2:checked ~ .sp-list .tr-row-2 .sp-song,
 #tr-3:checked ~ .sp-list .tr-row-3 .sp-song,
 #tr-4:checked ~ .sp-list .tr-row-4 .sp-song,
+#tr-5:checked ~ .sp-list .tr-row-5 .sp-song,
+#tr-6:checked ~ .sp-list .tr-row-6 .sp-song,
+#tr-7:checked ~ .sp-list .tr-row-7 .sp-song,
+#tr-8:checked ~ .sp-list .tr-row-8 .sp-song,
+#tr-9:checked ~ .sp-list .tr-row-9 .sp-song,
+#tr-10:checked ~ .sp-list .tr-row-10 .sp-song,
+#tr-11:checked ~ .sp-list .tr-row-11 .sp-song,
+#tr-12:checked ~ .sp-list .tr-row-12 .sp-song,
+#tr-13:checked ~ .sp-list .tr-row-13 .sp-song,
+#tr-14:checked ~ .sp-list .tr-row-14 .sp-song,
+#tr-15:checked ~ .sp-list .tr-row-15 .sp-song,
 #tr-1:checked ~ .sp-list .tr-row-1 .sp-time,
 #tr-2:checked ~ .sp-list .tr-row-2 .sp-time,
 #tr-3:checked ~ .sp-list .tr-row-3 .sp-time,
-#tr-4:checked ~ .sp-list .tr-row-4 .sp-time {
+#tr-4:checked ~ .sp-list .tr-row-4 .sp-time,
+#tr-5:checked ~ .sp-list .tr-row-5 .sp-time,
+#tr-6:checked ~ .sp-list .tr-row-6 .sp-time,
+#tr-7:checked ~ .sp-list .tr-row-7 .sp-time,
+#tr-8:checked ~ .sp-list .tr-row-8 .sp-time,
+#tr-9:checked ~ .sp-list .tr-row-9 .sp-time,
+#tr-10:checked ~ .sp-list .tr-row-10 .sp-time,
+#tr-11:checked ~ .sp-list .tr-row-11 .sp-time,
+#tr-12:checked ~ .sp-list .tr-row-12 .sp-time,
+#tr-13:checked ~ .sp-list .tr-row-13 .sp-time,
+#tr-14:checked ~ .sp-list .tr-row-14 .sp-time,
+#tr-15:checked ~ .sp-list .tr-row-15 .sp-time {
   color: #1db954;
 }
 
 #tr-1:checked ~ .sp-list .tr-row-1 .sp-song::before,
 #tr-2:checked ~ .sp-list .tr-row-2 .sp-song::before,
 #tr-3:checked ~ .sp-list .tr-row-3 .sp-song::before,
-#tr-4:checked ~ .sp-list .tr-row-4 .sp-song::before {
+#tr-4:checked ~ .sp-list .tr-row-4 .sp-song::before,
+#tr-5:checked ~ .sp-list .tr-row-5 .sp-song::before,
+#tr-6:checked ~ .sp-list .tr-row-6 .sp-song::before,
+#tr-7:checked ~ .sp-list .tr-row-7 .sp-song::before,
+#tr-8:checked ~ .sp-list .tr-row-8 .sp-song::before,
+#tr-9:checked ~ .sp-list .tr-row-9 .sp-song::before,
+#tr-10:checked ~ .sp-list .tr-row-10 .sp-song::before,
+#tr-11:checked ~ .sp-list .tr-row-11 .sp-song::before,
+#tr-12:checked ~ .sp-list .tr-row-12 .sp-song::before,
+#tr-13:checked ~ .sp-list .tr-row-13 .sp-song::before,
+#tr-14:checked ~ .sp-list .tr-row-14 .sp-song::before,
+#tr-15:checked ~ .sp-list .tr-row-15 .sp-song::before {
   content: "▶ ";
 }
 
