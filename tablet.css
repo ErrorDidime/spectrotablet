@@ -22,19 +22,20 @@
 
 .rpg-phone-screen {
   width: 100%;
-  height: calc(100% - 14px);
+  height: 522px;
   background: linear-gradient(160deg, #241247 0%, #5b7fd6 100%);
   border-radius: 24px;
   overflow: hidden;
   position: relative;
-  display: flex;
-  flex-direction: column;
   color: #ffffff;
 }
 
 .rpg-status-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
   height: 22px;
-  flex: 0 0 22px;
   background: rgba(0, 0, 0, 0.35);
   display: flex;
   justify-content: space-between;
@@ -42,19 +43,20 @@
   padding: 0 12px;
   font-size: 10px;
   font-weight: 600;
-  z-index: 15;
+  z-index: 25;
 }
 
 .rpg-phone-screen input[type="radio"] {
   display: none;
 }
 
-/* Stały wymiar każdej aplikacji wewnątrz ekranu */
 .rpg-view {
   display: none;
-  flex: 1 1 auto;
-  height: calc(100% - 46px);
-  max-height: calc(100% - 46px);
+  position: absolute;
+  top: 22px;
+  left: 0;
+  right: 0;
+  bottom: 24px;
   overflow: hidden;
   box-sizing: border-box;
 }
@@ -68,7 +70,6 @@
   flex-direction: column;
 }
 
-/* Górny pasek aplikacji z przyciskiem powrotu */
 .app-topbar {
   height: 34px;
   flex: 0 0 34px;
@@ -99,15 +100,17 @@
   width: 48px;
 }
 
-/* Dolny pasek systemowy */
 .rpg-home-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
   height: 24px;
-  flex: 0 0 24px;
   background: rgba(0, 0, 0, 0.45);
   display: flex;
   justify-content: center;
   align-items: center;
-  z-index: 15;
+  z-index: 25;
 }
 
 .rpg-home-pill {
@@ -122,7 +125,6 @@
   background: #ffffff;
 }
 
-/* --- PULPIT --- */
 .view-home {
   justify-content: center;
   align-items: center;
@@ -177,10 +179,8 @@
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.75);
 }
 
-/* --- ZDJĘCIA --- */
 .view-photos {
   background: #121214;
-  position: relative;
 }
 
 .photo-grid {
@@ -267,7 +267,6 @@
   display: flex;
 }
 
-/* --- NOTATNIK (bez przesuwania tekstu) --- */
 .view-notes {
   background: #f8f5ee;
   color: #262626;
@@ -354,7 +353,6 @@
   display: block;
 }
 
-/* --- MAIL --- */
 .view-mail {
   background: #ffffff;
   color: #1f2328;
@@ -442,7 +440,6 @@
   display: block;
 }
 
-/* --- SPOTIFY --- */
 .view-spotify {
   background: linear-gradient(180deg, #1d3261 0%, #121212 42%);
 }
