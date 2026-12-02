@@ -81,7 +81,9 @@
 #scr-bank:checked ~ .view-bank,
 #scr-wholesale:checked ~ .view-wholesale,
 #scr-justeat:checked ~ .view-justeat,
-#scr-sudoku:checked ~ .view-sudoku {
+#scr-sudoku:checked ~ .view-sudoku 
+#scr-sudoku:checked ~ .view-sudoku,
+#scr-stardew:checked ~ .view-stardew {
   display: flex;
   flex-direction: column;
 }
@@ -216,7 +218,13 @@
 .icon-sms { background: linear-gradient(135deg, #34d399 0%, #059669 100%); }
 .icon-notes { background: linear-gradient(135deg, #f6d365 0%, #fda085 100%); }
 .icon-mail { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
-
+.icon-stardew {
+  background-color: #3b82f6;
+  background-image: url("https://s3-new.macosicons.com/macosicons/parse/Stardew_Valley_0NvLFF9K6X_lowResPng-04272353fb.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
 .rpg-app-label {
   font-size: 11px;
   font-weight: 600;
@@ -1520,6 +1528,109 @@
   color: #a5b4fc;
 }
 
+/* --- STARDEW VALLEY (pełny GIF na tle, popup na środku po 25s) --- */
+.view-stardew {
+  background: #0f141e;
+  color: #ffffff;
+}
+
+.sdv-topbar {
+  background: #233047;
+}
+
+.sdv-body {
+  position: relative;
+  width: 411px;
+  height: 628px;
+  flex: 0 0 628px;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  display: block;
+  overflow: hidden;
+  background-color: #162032;
+  background-image: url("https://i.imgur.com/xxKB3vf.gif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.sdv-body br {
+  display: none;
+}
+
+.sdv-gif-stage {
+  display: none;
+}
+
+.sdv-popup {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 5;
+  width: calc(100% - 36px);
+  max-width: 330px;
+  background: rgba(24, 29, 39, 0.96);
+  border: 2px solid #f5b041;
+  border-radius: 16px;
+  padding: 20px 18px;
+  box-sizing: border-box;
+  text-align: center;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.72);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  opacity: 0;
+  transform: translate(-50%, -44%) scale(0.96);
+  pointer-events: none;
+  animation: sdvPopupShow 0.45s ease 25s forwards;
+}
+
+@keyframes sdvPopupShow {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -44%) scale(0.96);
+    pointer-events: none;
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+    pointer-events: auto;
+  }
+}
+
+.sdv-popup-badge {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(245, 176, 65, 0.18);
+  color: #f5b041;
+}
+
+.sdv-popup-text {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #ffffff;
+}
+
+.sdv-popup-btn {
+  margin-top: 4px;
+  padding: 8px 18px;
+  border-radius: 10px;
+  background: #f5b041;
+  color: #15181e;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.sdv-popup-btn:hover {
+  background: #f8c471;
+}
 /* --- KONTAKTY --- */
 .view-contacts {
   background: #14161f;
