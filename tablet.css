@@ -1,0 +1,459 @@
+<style>
+  /* Kontener główny tabletu - proporcje 550x380px */
+  .rpg-tablet-body {
+    width: 550px;
+    height: 380px;
+    background: #1a1a1d;
+    border-radius: 26px;
+    padding: 16px;
+    box-sizing: border-box;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.6), inset 0 0 0 2px #333;
+    margin: 20px auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: relative;
+    user-select: none;
+  }
+
+  /* Kamera przednia */
+  .rpg-tablet-cam {
+    width: 8px;
+    height: 8px;
+    background: #0b0b0d;
+    border: 1px solid #3a3a40;
+    border-radius: 50%;
+    position: absolute;
+    left: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  /* Ekran tabletu */
+  .rpg-tablet-screen {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #2b1055 0%, #7597de 100%);
+    border-radius: 14px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+  }
+
+  /* Pasek stanu na górze */
+  .rpg-status-bar {
+    height: 22px;
+    background: rgba(0, 0, 0, 0.35);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 12px;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    z-index: 10;
+  }
+
+  /* Ukrywanie radio buttonów sterujących nawigacją */
+  .rpg-tablet-screen input[type="radio"] {
+    display: none;
+  }
+
+  /* Wspólne style dla ekranów aplikacji */
+  .rpg-view {
+    display: none;
+    flex: 1;
+    height: calc(100% - 48px);
+    overflow-y: auto;
+    box-sizing: border-box;
+    animation: fadeIn 0.2s ease-in-out;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.98); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  /* Logika przełączania ekranów (Czysty CSS) */
+  #tab-home:checked ~ .view-home,
+  #tab-photos:checked ~ .view-photos,
+  #tab-notes:checked ~ .view-notes,
+  #tab-mail:checked ~ .view-mail,
+  #tab-spotify:checked ~ .view-spotify {
+    display: flex;
+  }
+
+  /* Pasek nawigacji na dole (Home button) */
+  .rpg-nav-bar {
+    height: 26px;
+    background: rgba(0, 0, 0, 0.45);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+  }
+
+  .rpg-home-btn {
+    width: 90px;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  .rpg-home-btn:hover {
+    background: #fff;
+    width: 105px;
+  }
+
+  /* --- EKRAN GŁÓWNY (PULPIT) --- */
+  .view-home {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .rpg-clock {
+    font-size: 42px;
+    font-weight: 200;
+    margin-bottom: 25px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  }
+
+  .rpg-app-grid {
+    display: flex;
+    gap: 28px;
+  }
+
+  .rpg-app-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+  .rpg-app-icon:hover {
+    transform: translateY(-4px);
+  }
+
+  .rpg-icon-box {
+    width: 58px;
+    height: 58px;
+    border-radius: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    margin-bottom: 6px;
+  }
+
+  .icon-photos { background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%); color: #333; }
+  .icon-notes { background: linear-gradient(135deg, #f6d365 0%, #fda085 100%); color: #333; }
+  .icon-mail { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); color: #fff; }
+  .icon-spotify { background: #1DB954; color: #fff; }
+
+  .rpg-app-label {
+    font-size: 11px;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.8);
+  }
+
+  /* --- APLIKACJA: ZDJĘCIA --- */
+  .view-photos {
+    background: #121212;
+    flex-direction: column;
+    padding: 12px;
+    position: relative;
+  }
+
+  .app-header {
+    font-size: 15px;
+    font-weight: bold;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #2a2a2a;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+
+  .photo-thumb {
+    width: 100%;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+    border: 1px solid #333;
+  }
+  .photo-thumb:hover {
+    opacity: 0.85;
+  }
+
+  /* Powiększenie zdjęcia (Lightbox) */
+  .photo-modal {
+    display: none;
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.92);
+    z-index: 20;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+  }
+
+  .photo-modal img {
+    max-width: 90%;
+    max-height: 230px;
+    border-radius: 6px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.8);
+  }
+
+  .photo-caption {
+    font-size: 12px;
+    color: #ccc;
+    margin-top: 8px;
+  }
+
+  .close-photo-btn {
+    margin-top: 8px;
+    background: #333;
+    color: #fff;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 11px;
+    cursor: pointer;
+  }
+
+  #pic-1:checked ~ .modal-1,
+  #pic-2:checked ~ .modal-2,
+  #pic-3:checked ~ .modal-3,
+  #pic-4:checked ~ .modal-4,
+  #pic-5:checked ~ .modal-5,
+  #pic-6:checked ~ .modal-6 {
+    display: flex;
+  }
+
+  /* --- APLIKACJA: NOTATNIK --- */
+  .view-notes {
+    background: #f9f7f2;
+    color: #2c2c2c;
+    flex-direction: row;
+  }
+
+  .notes-sidebar {
+    width: 140px;
+    background: #ece8df;
+    border-right: 1px solid #dcd6c8;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .notes-sidebar-title {
+    padding: 10px 12px;
+    font-weight: bold;
+    font-size: 13px;
+    background: #e2ddd2;
+    color: #555;
+  }
+
+  .note-item-label {
+    padding: 10px 12px;
+    font-size: 12px;
+    border-bottom: 1px solid #e0dbd0;
+    cursor: pointer;
+    transition: 0.15s;
+  }
+  .note-item-label:hover {
+    background: #e4dfd3;
+  }
+
+  .notes-content-area {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    background-image: linear-gradient(#e8e4dc 1px, transparent 1px);
+    background-size: 100% 22px;
+    line-height: 22px;
+  }
+
+  .note-text {
+    display: none;
+    font-size: 12.5px;
+  }
+
+  .note-text h4 {
+    margin: 0 0 8px 0;
+    font-size: 15px;
+    color: #b58900;
+  }
+
+  #note-lou:checked ~ .notes-sidebar label[for="note-lou"],
+  #note-eliot:checked ~ .notes-sidebar label[for="note-eliot"],
+  #note-kurt:checked ~ .notes-sidebar label[for="note-kurt"],
+  #note-lambert:checked ~ .notes-sidebar label[for="note-lambert"],
+  #note-iskra:checked ~ .notes-sidebar label[for="note-iskra"] {
+    background: #f6d365;
+    font-weight: bold;
+  }
+
+  #note-lou:checked ~ .notes-content-area .content-lou,
+  #note-eliot:checked ~ .notes-content-area .content-eliot,
+  #note-kurt:checked ~ .notes-content-area .content-kurt,
+  #note-lambert:checked ~ .notes-content-area .content-lambert,
+  #note-iskra:checked ~ .notes-content-area .content-iskra {
+    display: block;
+  }
+
+  /* --- APLIKACJA: MAIL --- */
+  .view-mail {
+    background: #ffffff;
+    color: #222;
+    flex-direction: row;
+  }
+
+  .mail-list {
+    width: 185px;
+    border-right: 1px solid #e0e0e0;
+    background: #f5f7fa;
+    overflow-y: auto;
+  }
+
+  .mail-header-bar {
+    padding: 10px;
+    background: #1a73e8;
+    color: #fff;
+    font-size: 13px;
+    font-weight: bold;
+  }
+
+  .mail-tab-label {
+    display: block;
+    padding: 10px;
+    border-bottom: 1px solid #e5e5e5;
+    cursor: pointer;
+    font-size: 11px;
+  }
+  .mail-tab-label strong {
+    display: block;
+    font-size: 12px;
+    color: #111;
+    margin-bottom: 2px;
+  }
+  .mail-tab-label span {
+    color: #666;
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  #mail-1:checked ~ .mail-list label[for="mail-1"],
+  #mail-2:checked ~ .mail-list label[for="mail-2"],
+  #mail-3:checked ~ .mail-list label[for="mail-3"] {
+    background: #e8f0fe;
+    border-left: 3px solid #1a73e8;
+  }
+
+  .mail-reader {
+    flex: 1;
+    padding: 14px;
+    overflow-y: auto;
+    font-size: 12px;
+    line-height: 1.45;
+  }
+
+  .mail-body {
+    display: none;
+  }
+
+  .mail-meta {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+    font-size: 11px;
+    color: #555;
+  }
+  .mail-meta h4 {
+    margin: 0 0 4px 0;
+    font-size: 14px;
+    color: #000;
+  }
+
+  #mail-1:checked ~ .mail-reader .m-body-1,
+  #mail-2:checked ~ .mail-reader .m-body-2,
+  #mail-3:checked ~ .mail-reader .m-body-3 {
+    display: block;
+  }
+
+  /* --- APLIKACJA: SPOTIFY --- */
+  .view-spotify {
+    background: linear-gradient(180deg, #1e3264 0%, #121212 45%);
+    flex-direction: column;
+    padding: 14px;
+  }
+
+  .sp-top {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    margin-bottom: 14px;
+  }
+
+  .sp-cover {
+    width: 75px;
+    height: 75px;
+    background: linear-gradient(45deg, #1DB954, #191414);
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  }
+
+  .sp-info h3 {
+    margin: 2px 0;
+    font-size: 16px;
+  }
+  .sp-info p {
+    margin: 0;
+    font-size: 11px;
+    color: #b3b3b3;
+  }
+
+  .sp-tracklist {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .sp-track {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 10px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 4px;
+    font-size: 12px;
+  }
+  .sp-track:hover {
+    background: rgba(255,255,255,0.12);
+  }
+  .sp-track-title {
+    font-weight: bold;
+    color: #fff;
+  }
+  .sp-track-artist {
+    font-size: 10.5px;
+    color: #a7a7a7;
+  }
+  .sp-playing {
+    color: #1DB954;
+  }
+</style>
