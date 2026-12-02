@@ -1,30 +1,38 @@
+:root {
+  --tapeta: url("https://picsum.photos/id/1016/1000/1500");
+}
+
 .rpg-phone-body {
-  width: 320px;
-  height: 568px;
+  width: 500px;
+  height: 780px;
   background: #17171a;
-  border-radius: 36px;
-  padding: 18px 12px 14px 12px;
+  border-radius: 42px;
+  padding: 20px 14px 16px 14px;
   box-sizing: border-box;
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55), inset 0 0 0 2px #2f2f36;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.6), inset 0 0 0 2px #2f2f36;
   margin: 18px auto;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   position: relative;
   user-select: none;
 }
 
+.rpg-phone-body br {
+  display: none;
+}
+
 .rpg-phone-speaker {
-  width: 44px;
-  height: 4px;
+  width: 64px;
+  height: 5px;
   background: #2e2e34;
-  border-radius: 4px;
-  margin: 0 auto 10px auto;
+  border-radius: 5px;
+  margin: 0 auto 12px auto;
 }
 
 .rpg-phone-screen {
-  width: 100%;
-  height: 522px;
-  background: linear-gradient(160deg, #241247 0%, #5b7fd6 100%);
-  border-radius: 24px;
+  width: 472px;
+  height: 722px;
+  background: #121216;
+  border-radius: 28px;
   overflow: hidden;
   position: relative;
   color: #ffffff;
@@ -34,16 +42,17 @@
   position: absolute;
   top: 0;
   left: 0;
-  right: 0;
-  height: 22px;
-  background: rgba(0, 0, 0, 0.35);
+  width: 472px;
+  height: 26px;
+  background: rgba(0, 0, 0, 0.45);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0 12px;
-  font-size: 10px;
+  padding: 0 16px;
+  box-sizing: border-box;
+  font-size: 11px;
   font-weight: 600;
-  z-index: 25;
+  z-index: 30;
 }
 
 .rpg-phone-screen input[type="radio"] {
@@ -53,10 +62,10 @@
 .rpg-view {
   display: none;
   position: absolute;
-  top: 22px;
+  top: 26px;
   left: 0;
-  right: 0;
-  bottom: 24px;
+  width: 472px;
+  height: 668px;
   overflow: hidden;
   box-sizing: border-box;
 }
@@ -71,22 +80,24 @@
 }
 
 .app-topbar {
-  height: 34px;
-  flex: 0 0 34px;
+  width: 472px;
+  height: 40px;
+  flex: 0 0 40px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 10px;
-  font-size: 13px;
+  padding: 0 14px;
+  box-sizing: border-box;
+  font-size: 14px;
   font-weight: 700;
   border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .back-btn {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
-  padding: 3px 8px;
-  border-radius: 10px;
+  padding: 4px 10px;
+  border-radius: 12px;
   background: rgba(255, 255, 255, 0.16);
   color: #ffffff;
   cursor: pointer;
@@ -97,27 +108,27 @@
 }
 
 .topbar-spacer {
-  width: 48px;
+  width: 64px;
 }
 
 .rpg-home-bar {
   position: absolute;
   bottom: 0;
   left: 0;
-  right: 0;
-  height: 24px;
-  background: rgba(0, 0, 0, 0.45);
+  width: 472px;
+  height: 28px;
+  background: rgba(0, 0, 0, 0.55);
   display: flex;
   justify-content: center;
   align-items: center;
-  z-index: 25;
+  z-index: 30;
 }
 
 .rpg-home-pill {
-  width: 84px;
-  height: 4px;
-  background: rgba(255, 255, 255, 0.75);
-  border-radius: 4px;
+  width: 110px;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 5px;
   cursor: pointer;
 }
 
@@ -125,48 +136,59 @@
   background: #ffffff;
 }
 
+/* --- PULPIT + TAPETA Z LINKU --- */
 .view-home {
+  width: 472px;
+  height: 668px;
+  background-image: linear-gradient(rgba(10, 10, 18, 0.35), rgba(10, 10, 18, 0.55)), var(--tapeta);
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
   justify-content: center;
   align-items: center;
-  padding: 16px;
+  padding: 24px;
 }
 
 .rpg-clock {
-  font-size: 44px;
+  font-size: 62px;
   font-weight: 200;
   line-height: 1.05;
-  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+  text-shadow: 0 3px 14px rgba(0, 0, 0, 0.65);
 }
 
 .rpg-date {
-  font-size: 12px;
-  opacity: 0.9;
-  margin-bottom: 34px;
+  font-size: 14px;
+  opacity: 0.95;
+  margin-bottom: 48px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
 }
 
 .rpg-app-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px 28px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px 32px;
+  max-width: 340px;
 }
 
 .rpg-app-icon {
   display: flex;
   flex-direction: column;
   align-items: center;
+  width: 82px;
   cursor: pointer;
 }
 
 .rpg-icon-box {
-  width: 54px;
-  height: 54px;
-  border-radius: 14px;
+  width: 68px;
+  height: 68px;
+  border-radius: 18px;
   display: flex;
   justify-content: center;
   align-items: center;
-  font-size: 24px;
-  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
-  margin-bottom: 6px;
+  font-size: 30px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45);
+  margin-bottom: 8px;
 }
 
 .icon-photos { background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%); }
@@ -175,30 +197,34 @@
 .icon-spotify { background: #1db954; }
 
 .rpg-app-label {
-  font-size: 11px;
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.75);
+  font-size: 12px;
+  font-weight: 600;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85);
 }
 
+/* --- ZDJĘCIA --- */
 .view-photos {
   background: #121214;
 }
 
 .photo-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 8px;
-  padding: 10px;
+  width: 472px;
+  height: 628px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px;
+  box-sizing: border-box;
   overflow-y: auto;
-  flex: 1;
-  align-content: start;
+  align-content: flex-start;
 }
 
 .photo-cell {
   display: block;
-  width: 100%;
-  aspect-ratio: 1 / 1;
+  width: 140px;
+  height: 140px;
   overflow: hidden;
-  border-radius: 8px;
+  border-radius: 10px;
   border: 1px solid #2b2b30;
   cursor: pointer;
 }
@@ -213,48 +239,48 @@
 .photo-modal {
   display: none;
   position: absolute;
-  top: 34px;
+  top: 40px;
   left: 0;
-  right: 0;
-  bottom: 0;
+  width: 472px;
+  height: 628px;
   background: rgba(12, 12, 14, 0.96);
   z-index: 20;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  padding: 14px;
+  padding: 20px;
   box-sizing: border-box;
 }
 
 .modal-img-wrap {
   display: block;
-  width: 100%;
-  max-height: 280px;
-  text-align: center;
+  max-width: 420px;
+  max-height: 420px;
   cursor: pointer;
 }
 
 .photo-modal img {
-  max-width: 100%;
-  max-height: 280px;
-  border-radius: 8px;
+  max-width: 420px;
+  max-height: 420px;
+  border-radius: 10px;
   object-fit: contain;
+  display: block;
 }
 
 .photo-caption {
-  font-size: 12px;
+  font-size: 13px;
   color: #d4d4d8;
-  margin-top: 10px;
+  margin-top: 14px;
   text-align: center;
 }
 
 .close-photo-btn {
-  margin-top: 12px;
+  margin-top: 14px;
   background: #27272a;
   color: #ffffff;
-  padding: 6px 14px;
+  padding: 7px 16px;
   border-radius: 14px;
-  font-size: 11px;
+  font-size: 12px;
   cursor: pointer;
 }
 
@@ -267,6 +293,7 @@
   display: flex;
 }
 
+/* --- NOTATNIK --- */
 .view-notes {
   background: #f8f5ee;
   color: #262626;
@@ -284,21 +311,23 @@
 }
 
 .notes-tabs {
-  display: flex;
+  width: 472px;
   flex: 0 0 auto;
-  overflow-x: auto;
+  display: flex;
+  flex-wrap: wrap;
   background: #efeae0;
   border-bottom: 1px solid #dcd4c5;
 }
 
 .note-tab {
   flex: 1 0 auto;
-  padding: 8px 9px;
-  font-size: 11px;
+  padding: 10px 12px;
+  font-size: 12px;
   text-align: center;
   cursor: pointer;
   color: #555;
   border-bottom: 2px solid transparent;
+  box-sizing: border-box;
 }
 
 #n-lou:checked ~ .notes-tabs label[for="n-lou"],
@@ -313,15 +342,13 @@
 }
 
 .notes-paper {
+  width: 472px;
   flex: 1;
-  padding: 14px;
+  padding: 18px 20px;
+  box-sizing: border-box;
   overflow-y: auto;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  align-items: stretch;
   background-image: linear-gradient(#e7e1d5 1px, transparent 1px);
-  background-size: 100% 22px;
+  background-size: 100% 24px;
 }
 
 .note-entry {
@@ -332,16 +359,16 @@
 }
 
 .note-title {
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 700;
   color: #9e6b0b;
-  line-height: 22px;
-  margin-bottom: 8px;
+  line-height: 24px;
+  margin-bottom: 10px;
 }
 
 .note-body {
-  font-size: 12.5px;
-  line-height: 22px;
+  font-size: 13.5px;
+  line-height: 24px;
   color: #262626;
 }
 
@@ -353,6 +380,7 @@
   display: block;
 }
 
+/* --- MAIL --- */
 .view-mail {
   background: #ffffff;
   color: #1f2328;
@@ -365,8 +393,9 @@
 }
 
 .mail-inbox-list {
+  width: 472px;
   flex: 0 0 auto;
-  max-height: 156px;
+  max-height: 210px;
   overflow-y: auto;
   border-bottom: 2px solid #e5e7eb;
   background: #f8fafc;
@@ -374,23 +403,20 @@
 
 .mail-row {
   display: block;
-  padding: 8px 12px;
+  padding: 10px 16px;
   border-bottom: 1px solid #e5e7eb;
   cursor: pointer;
 }
 
 .mail-sender {
-  font-size: 11.5px;
+  font-size: 12.5px;
   font-weight: 700;
   color: #111827;
 }
 
 .mail-subject {
-  font-size: 11px;
+  font-size: 11.5px;
   color: #4b5563;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 #m-1:checked ~ .mail-inbox-list label[for="m-1"],
@@ -401,12 +427,11 @@
 }
 
 .mail-preview {
+  width: 472px;
   flex: 1;
-  padding: 12px 14px;
+  padding: 16px 20px;
+  box-sizing: border-box;
   overflow-y: auto;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
 }
 
 .mail-msg {
@@ -414,23 +439,23 @@
 }
 
 .mail-msg-title {
-  font-size: 13.5px;
+  font-size: 15px;
   font-weight: 700;
   color: #111827;
-  margin-bottom: 3px;
+  margin-bottom: 4px;
 }
 
 .mail-msg-meta {
-  font-size: 10.5px;
+  font-size: 11px;
   color: #6b7280;
-  padding-bottom: 8px;
-  margin-bottom: 8px;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
   border-bottom: 1px solid #eeeeee;
 }
 
 .mail-msg-text {
-  font-size: 12px;
-  line-height: 1.45;
+  font-size: 13px;
+  line-height: 1.5;
   color: #262626;
 }
 
@@ -440,6 +465,7 @@
   display: block;
 }
 
+/* --- SPOTIFY --- */
 .view-spotify {
   background: linear-gradient(180deg, #1d3261 0%, #121212 42%);
 }
@@ -450,74 +476,78 @@
 }
 
 .sp-header {
+  width: 472px;
   display: flex;
-  gap: 12px;
+  gap: 16px;
   align-items: center;
-  padding: 12px;
+  padding: 16px;
+  box-sizing: border-box;
   flex: 0 0 auto;
 }
 
 .sp-cover {
-  width: 66px;
-  height: 66px;
-  flex: 0 0 66px;
-  border-radius: 8px;
+  width: 82px;
+  height: 82px;
+  flex: 0 0 82px;
+  border-radius: 10px;
   background: linear-gradient(135deg, #1db954, #14532d);
   display: flex;
   justify-content: center;
   align-items: center;
-  font-size: 28px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+  font-size: 34px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.45);
 }
 
 .sp-tag {
-  font-size: 9.5px;
-  letter-spacing: 0.8px;
+  font-size: 10px;
+  letter-spacing: 1px;
   color: #d1d5db;
 }
 
 .sp-title {
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 700;
-  line-height: 1.2;
-  margin: 2px 0;
+  line-height: 1.25;
+  margin: 3px 0;
 }
 
 .sp-sub {
-  font-size: 11px;
+  font-size: 12px;
   color: #b3b3b3;
 }
 
 .sp-list {
+  width: 472px;
   flex: 1;
   overflow-y: auto;
-  padding: 0 12px 12px 12px;
+  padding: 0 16px 16px 16px;
+  box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
 }
 
 .sp-item {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 7px 10px;
+  padding: 10px 14px;
   background: rgba(255, 255, 255, 0.06);
-  border-radius: 6px;
+  border-radius: 8px;
 }
 
 .sp-song {
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 600;
 }
 
 .sp-artist {
-  font-size: 10.5px;
+  font-size: 11px;
   color: #b3b3b3;
 }
 
 .sp-time {
-  font-size: 11px;
+  font-size: 12px;
   color: #b3b3b3;
 }
 
