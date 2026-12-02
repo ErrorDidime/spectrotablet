@@ -1,5 +1,5 @@
 :root {
-  --tapeta: url("https://picsum.photos/id/1016/1000/1500");
+  --tapeta: url("https://i.imgur.com/I6xmtYo.jpeg");
 }
 
 .rpg-phone-body {
@@ -304,12 +304,24 @@
   cursor: pointer;
 }
 
-.photo-cell img {
+.photo-thumb {
+  display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  display: block;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
+
+.p-pic-1 { background-image: url("https://i.pinimg.com/736x/64/a7/e6/64a7e6bb508541ef07e7ef7481c9cb53.jpg"); }
+.p-pic-2 { background-image: url("https://i.imgur.com/W4ZkIzh.jpeg"); }
+.p-pic-3 { background-image: url("https://i.imgur.com/hIkLi2y.jpeg"); }
+.p-pic-4 { background-image: url("https://i.pinimg.com/736x/83/26/e5/8326e574b787482397bb2a4b4bf02fcf.jpg"); }
+.p-pic-5 { background-image: url("https://i.pinimg.com/1200x/0f/d0/86/0fd086bc2129963dfe6062dda7f9da13.jpg"); }
+.p-pic-6 { background-image: url("https://i.pinimg.com/736x/a2/fd/be/a2fdbe06a65bdaaea755fcd71b71bbb1.jpg"); }
+.p-pic-7 { background-image: url("https://i.pinimg.com/736x/2c/18/09/2c180954bcf1fa8668151a3f89c5fd82.jpg"); }
+.p-pic-8 { background-image: url("https://i.imgur.com/IK4Xqxr.png"); }
+.p-pic-9 { background-image: url("https://i.imgur.com/6TJ2SXh.png"); }
 
 .photo-modal {
   display: none;
@@ -327,19 +339,16 @@
   box-sizing: border-box;
 }
 
-.modal-img-wrap {
+.modal-img-box {
   display: block;
-  max-width: 379px;
-  max-height: 500px;
-  cursor: pointer;
-}
-
-.photo-modal img {
-  max-width: 379px;
-  max-height: 500px;
+  width: 379px;
+  height: 500px;
+  max-width: 100%;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
   border-radius: 8px;
-  object-fit: contain;
-  display: block;
+  cursor: pointer;
 }
 
 .close-photo-btn {
