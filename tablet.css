@@ -81,7 +81,6 @@
 #scr-bank:checked ~ .view-bank,
 #scr-wholesale:checked ~ .view-wholesale,
 #scr-justeat:checked ~ .view-justeat,
-#scr-sudoku:checked ~ .view-sudoku 
 #scr-sudoku:checked ~ .view-sudoku,
 #scr-stardew:checked ~ .view-stardew {
   display: flex;
@@ -225,6 +224,7 @@
   background-position: center;
   background-repeat: no-repeat;
 }
+
 .rpg-app-label {
   font-size: 11px;
   font-weight: 600;
@@ -357,7 +357,10 @@
 #zoom-3:checked ~ .modal-3,
 #zoom-4:checked ~ .modal-4,
 #zoom-5:checked ~ .modal-5,
-#zoom-6:checked ~ .modal-6 {
+#zoom-6:checked ~ .modal-6,
+#zoom-7:checked ~ .modal-7,
+#zoom-8:checked ~ .modal-8,
+#zoom-9:checked ~ .modal-9 {
   display: flex;
 }
 
@@ -389,8 +392,8 @@
 
 .note-tab {
   flex: 1 0 auto;
-  padding: 9px 10px;
-  font-size: 11.5px;
+  padding: 7px 8px;
+  font-size: 11px;
   text-align: center;
   cursor: pointer;
   color: #555;
@@ -398,11 +401,13 @@
   box-sizing: border-box;
 }
 
-#n-lou:checked ~ .notes-tabs label[for="n-lou"],
+#n-kronika:checked ~ .notes-tabs label[for="n-kronika"],
+#n-iskra:checked ~ .notes-tabs label[for="n-iskra"],
 #n-eliot:checked ~ .notes-tabs label[for="n-eliot"],
 #n-kurt:checked ~ .notes-tabs label[for="n-kurt"],
+#n-louise:checked ~ .notes-tabs label[for="n-louise"],
 #n-lambert:checked ~ .notes-tabs label[for="n-lambert"],
-#n-iskra:checked ~ .notes-tabs label[for="n-iskra"] {
+#n-basile:checked ~ .notes-tabs label[for="n-basile"] {
   color: #111;
   font-weight: 700;
   background: #f8f5ee;
@@ -412,7 +417,7 @@
 .notes-paper {
   width: 411px;
   flex: 1;
-  padding: 18px 18px;
+  padding: 16px 18px;
   box-sizing: border-box;
   overflow-y: auto;
   background-image: linear-gradient(#e7e1d5 1px, transparent 1px);
@@ -431,20 +436,37 @@
   font-weight: 700;
   color: #9e6b0b;
   line-height: 24px;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
+}
+
+.note-subtitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: #7c5206;
+  line-height: 24px;
+  margin-top: 14px;
+  margin-bottom: 4px;
 }
 
 .note-body {
-  font-size: 13.5px;
+  font-size: 13px;
   line-height: 24px;
   color: #262626;
+  white-space: pre-line;
+  user-select: text;
 }
 
-#n-lou:checked ~ .notes-paper .entry-lou,
+.note-body br {
+  display: block;
+}
+
+#n-kronika:checked ~ .notes-paper .entry-kronika,
+#n-iskra:checked ~ .notes-paper .entry-iskra,
 #n-eliot:checked ~ .notes-paper .entry-eliot,
 #n-kurt:checked ~ .notes-paper .entry-kurt,
+#n-louise:checked ~ .notes-paper .entry-louise,
 #n-lambert:checked ~ .notes-paper .entry-lambert,
-#n-iskra:checked ~ .notes-paper .entry-iskra {
+#n-basile:checked ~ .notes-paper .entry-basile {
   display: block;
 }
 
@@ -496,7 +518,7 @@
 .mail-preview {
   width: 411px;
   flex: 1;
-  padding: 16px 18px;
+  padding: 14px 16px;
   box-sizing: border-box;
   overflow-y: auto;
 }
@@ -520,10 +542,14 @@
   border-bottom: 1px solid #eeeeee;
 }
 
-.mail-msg-text {
-  font-size: 13px;
-  line-height: 1.5;
-  color: #262626;
+.mail-msg-img {
+  display: block;
+  width: 100%;
+  max-width: 379px;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  box-sizing: border-box;
 }
 
 #m-1:checked ~ .mail-preview .msg-1,
@@ -1631,6 +1657,7 @@
 .sdv-popup-btn:hover {
   background: #f8c471;
 }
+
 /* --- KONTAKTY --- */
 .view-contacts {
   background: #14161f;
@@ -1778,4 +1805,18 @@
   align-self: flex-end;
   background: #0d9488;
   color: #ffffff;
+}
+
+.sms-photo-bubble {
+  padding: 5px;
+  max-width: 245px;
+}
+
+.sms-img {
+  display: block;
+  width: 100%;
+  max-width: 235px;
+  height: auto;
+  border-radius: 10px;
+  box-sizing: border-box;
 }
