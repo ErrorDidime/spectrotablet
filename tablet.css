@@ -76,7 +76,7 @@
 #scr-mail:checked ~ .view-mail,
 #scr-spotify:checked ~ .view-spotify,
 #scr-contacts:checked ~ .view-contacts,
-#scr-sms:checked ~ .view-sms,
+#scr-:checked ~ .view-,
 #scr-weather:checked ~ .view-weather,
 #scr-bank:checked ~ .view-bank,
 #scr-wholesale:checked ~ .view-wholesale,
@@ -216,7 +216,7 @@
 .icon-sudoku { background-image: url("https://play-lh.googleusercontent.com/87oiQzyyM5Ss3a8QnB-LEUce4anR6-yvfcntSX_IoGMeYLCH7SD36-FKj7Lv8B_4EWkxROi_PXhPjiyPH0wPcQ"); }
 .icon-stardew { background-image: url("https://m.media-amazon.com/images/I/41MWR3VC1cL.png"); }
 .icon-contacts { background-image: url("https://img.samsungapps.com/productNew/000008947582/ENG/IconImage_20260528090427798_NEW_WAP_ICON_512_512.png"); }
-.icon-sms { background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd9rtSBvGXgEPLuaktjReqk_xwTSvzjBd0_JZDJwfwD99XCH5DnSbCkAs&s=10"); }
+.icon- { background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd9rtSBvGXgEPLuaktjReqk_xwTSvzjBd0_JZDJwfwD99XCH5DnSbCkAs&s=10"); }
 .icon-notes { background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7QtUc35WjV0GJfIKBQ8npc5m6js439GCxMR4dlAdedg&s=10"); }
 .icon-mail { background-image: url("https://cdn.aptoide.com/imgs/e/c/e/eceef03de74d716d1da2a846aa1b5824_icon.png"); }
 
@@ -1824,6 +1824,18 @@
 .view-sms {
   background: #101318;
   color: #ffffff;
+}
+
+.sms-bubble hr {
+  display: block;
+  width: 100%;
+  height: 0;
+  border: none;
+  border-top: none;
+  background: transparent;
+  box-shadow: none;
+  margin: 4px 0;
+  padding: 0;
 }
 
 .sms-topbar {
