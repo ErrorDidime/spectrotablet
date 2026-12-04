@@ -83,7 +83,7 @@
 #scr-justeat:checked ~ .view-justeat,
 #scr-sudoku:checked ~ .view-sudoku,
 #scr-stardew:checked ~ .view-stardew,
-#scr-youtube:checked ~ .view-youtube,
+#scr-:checked ~ .view-youtube,
 #scr-google:checked ~ .view-google {
   display: flex;
   flex-direction: column;
@@ -1935,7 +1935,7 @@
 }
 
 .yt-topbar {
-  background: #0f0f0f;
+  background: #181818;
   border-bottom: 1px solid #272727;
 }
 
@@ -1945,122 +1945,47 @@
 }
 
 .yt-brand {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 700;
-  letter-spacing: -0.3px;
+  color: #ff4e45;
 }
 
-.yt-play-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 22px;
-  height: 15px;
-  border-radius: 4px;
-  background: #ff0000;
-  color: #ffffff;
-  font-size: 9px;
-}
-
-.yt-chips {
-  width: 411px;
-  flex: 0 0 auto;
-  display: flex;
-  gap: 6px;
-  padding: 8px 12px;
-  box-sizing: border-box;
-  border-bottom: 1px solid #222222;
-  overflow-x: auto;
-}
-
-.yt-chip {
-  padding: 5px 10px;
-  border-radius: 8px;
-  background: #272727;
-  color: #f1f1f1;
-  font-size: 11px;
-  font-weight: 600;
-  white-space: nowrap;
-}
-
-.yt-chip-active {
-  background: #ffffff;
-  color: #0f0f0f;
-}
-
-.yt-feed {
+.yt-simple-list {
   width: 411px;
   flex: 1;
   overflow-y: auto;
-  padding: 12px;
+  padding: 12px 14px;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 8px;
 }
 
-.yt-card {
+.yt-link-row {
   display: flex;
   flex-direction: column;
+  gap: 3px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
   text-decoration: none !important;
   color: #ffffff;
-  background: #181818;
-  border-radius: 10px;
-  overflow: hidden;
-  border: 1px solid #262626;
 }
 
-.yt-card:hover {
-  border-color: #444444;
+.yt-link-row:hover {
+  background: #242424;
+  border-color: #ff4e45;
 }
 
-.yt-thumb {
-  position: relative;
-  width: 100%;
-  height: 190px;
-  background-color: #202024;
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-
-.yt-t-1 { background-image: url("LINK_DO_MINIATURY_YT_1.jpg"); }
-.yt-t-2 { background-image: url("LINK_DO_MINIATURY_YT_2.jpg"); }
-.yt-t-3 { background-image: url("LINK_DO_MINIATURY_YT_3.jpg"); }
-.yt-t-4 { background-image: url("LINK_DO_MINIATURY_YT_4.jpg"); }
-.yt-t-5 { background-image: url("LINK_DO_MINIATURY_YT_5.jpg"); }
-.yt-t-6 { background-image: url("LINK_DO_MINIATURY_YT_6.jpg"); }
-.yt-t-7 { background-image: url("LINK_DO_MINIATURY_YT_7.jpg"); }
-.yt-t-8 { background-image: url("LINK_DO_MINIATURY_YT_8.jpg"); }
-
-.yt-duration {
-  position: absolute;
-  bottom: 8px;
-  right: 8px;
-  background: rgba(0, 0, 0, 0.85);
-  color: #ffffff;
-  font-size: 10.5px;
-  font-weight: 700;
-  padding: 2px 6px;
-  border-radius: 4px;
-}
-
-.yt-meta {
-  padding: 10px 12px;
-}
-
-.yt-title {
-  font-size: 13px;
+.yt-link-title {
+  font-size: 12.5px;
   font-weight: 700;
   line-height: 1.35;
   color: #ffffff;
-  margin-bottom: 3px;
 }
 
-.yt-sub {
+.yt-link-meta {
   font-size: 11px;
   color: #aaaaaa;
 }
