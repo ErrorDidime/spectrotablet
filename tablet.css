@@ -442,7 +442,8 @@
   box-sizing: border-box;
 }
 
-#n-kronika:checked ~ .notes-tabs label[for="n-kronika"],
+#n-spis:checked ~ .notes-tabs label[for="n-spis"],
+#n-todo:checked ~ .notes-tabs label[for="n-todo"],
 #n-iskra:checked ~ .notes-tabs label[for="n-iskra"],
 #n-eliot:checked ~ .notes-tabs label[for="n-eliot"],
 #n-kurt:checked ~ .notes-tabs label[for="n-kurt"],
@@ -501,7 +502,8 @@
   display: block;
 }
 
-#n-kronika:checked ~ .notes-paper .entry-kronika,
+#n-spis:checked ~ .notes-paper .entry-spis,
+#n-todo:checked ~ .notes-paper .entry-todo,
 #n-iskra:checked ~ .notes-paper .entry-iskra,
 #n-eliot:checked ~ .notes-paper .entry-eliot,
 #n-kurt:checked ~ .notes-paper .entry-kurt,
