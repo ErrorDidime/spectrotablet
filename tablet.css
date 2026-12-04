@@ -218,7 +218,7 @@
 .icon-sudoku { background-image: url("https://play-lh.googleusercontent.com/87oiQzyyM5Ss3a8QnB-LEUce4anR6-yvfcntSX_IoGMeYLCH7SD36-FKj7Lv8B_4EWkxROi_PXhPjiyPH0wPcQ"); }
 .icon-stardew { background-image: url("https://m.media-amazon.com/images/I/41MWR3VC1cL.png"); }
 .icon-contacts { background-image: url("https://img.samsungapps.com/productNew/000008947582/ENG/IconImage_20260528090427798_NEW_WAP_ICON_512_512.png"); }
-.icon- { background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd9rtSBvGXgEPLuaktjReqk_xwTSvzjBd0_JZDJwfwD99XCH5DnSbCkAs&s=10"); }
+.icon-sms { background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd9rtSBvGXgEPLuaktjReqk_xwTSvzjBd0_JZDJwfwD99XCH5DnSbCkAs&s=10"); }
 .icon-notes { background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7QtUc35WjV0GJfIKBQ8npc5m6js439GCxMR4dlAdedg&s=10"); }
 .icon-mail { background-image: url("https://cdn.aptoide.com/imgs/e/c/e/eceef03de74d716d1da2a846aa1b5824_icon.png"); }
 .icon-youtube { background-image: url("https://img.icons8.com/color/1200/youtube-play.jpg"); }
@@ -778,7 +778,7 @@
   content: "▶ ";
 }
 
-/* --- POGODA (układ kartowy w stylu prognozy) --- */
+/* --- POGODA --- */
 .view-weather {
   background: linear-gradient(180deg, #5ba4e5 0%, #68b59e 42%, #4c8ec9 100%);
   color: #ffffff;
@@ -1002,7 +1002,7 @@
   color: rgba(255, 255, 255, 0.92);
 }
 
-/* --- BANK (pole na PIN + przełącznik konta) --- */
+/* --- BANK --- */
 .view-bank {
   background: #11141c;
   color: #ffffff;
@@ -1162,7 +1162,7 @@
   color: #4ade80;
 }
 
-/* --- HURTOWNIA (styl Joseph Flach & Sons) --- */
+/* --- HURTOWNIA --- */
 .view-wholesale {
   background: #f7f6f1;
   color: #2b2e28;
@@ -1297,7 +1297,7 @@
   color: #5c8a3c;
 }
 
-/* --- JUST EAT (styl z pomarańczowym akcentem i logo) --- */
+/* --- JUST EAT --- */
 .view-justeat {
   background: #fff8f3;
   color: #241b15;
@@ -1648,7 +1648,7 @@
   color: #a5b4fc;
 }
 
-/* --- STARDEW VALLEY (pełny GIF na tle, popup na środku po 25s) --- */
+/* --- STARDEW VALLEY --- */
 .view-stardew {
   background: #0f141e;
   color: #ffffff;
@@ -1927,6 +1927,7 @@
   border-radius: 10px;
   box-sizing: border-box;
 }
+
 /* --- YOUTUBE --- */
 .view-youtube {
   background: #0f0f0f;
@@ -2029,6 +2030,11 @@
 .yt-t-1 { background-image: url("LINK_DO_MINIATURY_YT_1.jpg"); }
 .yt-t-2 { background-image: url("LINK_DO_MINIATURY_YT_2.jpg"); }
 .yt-t-3 { background-image: url("LINK_DO_MINIATURY_YT_3.jpg"); }
+.yt-t-4 { background-image: url("LINK_DO_MINIATURY_YT_4.jpg"); }
+.yt-t-5 { background-image: url("LINK_DO_MINIATURY_YT_5.jpg"); }
+.yt-t-6 { background-image: url("LINK_DO_MINIATURY_YT_6.jpg"); }
+.yt-t-7 { background-image: url("LINK_DO_MINIATURY_YT_7.jpg"); }
+.yt-t-8 { background-image: url("LINK_DO_MINIATURY_YT_8.jpg"); }
 
 .yt-duration {
   position: absolute;
