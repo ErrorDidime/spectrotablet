@@ -83,7 +83,7 @@
 #scr-justeat:checked ~ .view-justeat,
 #scr-sudoku:checked ~ .view-sudoku,
 #scr-stardew:checked ~ .view-stardew,
-#scr-:checked ~ .view-,
+#scr-youtube:checked ~ .view-youtube,
 #scr-google:checked ~ .view-google {
   display: flex;
   flex-direction: column;
