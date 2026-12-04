@@ -2040,7 +2040,10 @@
 #gg-2:checked ~ .gg-body .gg-ph-2,
 #gg-3:checked ~ .gg-body .gg-ph-3,
 #gg-4:checked ~ .gg-body .gg-ph-4,
-#gg-5:checked ~ .gg-body .gg-ph-5 {
+#gg-5:checked ~ .gg-body .gg-ph-5,
+#gg-6:checked ~ .gg-body .gg-ph-6,
+#gg-7:checked ~ .gg-body .gg-ph-7,
+#gg-8:checked ~ .gg-body .gg-ph-8 {
   display: inline;
 }
 
@@ -2099,7 +2102,10 @@
 #gg-2:checked ~ .gg-body label[for="gg-2"],
 #gg-3:checked ~ .gg-body label[for="gg-3"],
 #gg-4:checked ~ .gg-body label[for="gg-4"],
-#gg-5:checked ~ .gg-body label[for="gg-5"] {
+#gg-5:checked ~ .gg-body label[for="gg-5"],
+#gg-6:checked ~ .gg-body label[for="gg-6"],
+#gg-7:checked ~ .gg-body label[for="gg-7"],
+#gg-8:checked ~ .gg-body label[for="gg-8"] {
   background: #e8f0fe;
   font-weight: 600;
   color: #1a73e8;
@@ -2115,12 +2121,17 @@
   box-sizing: border-box;
 }
 
-#gg-1:checked ~ .gg-body .gg-res-1,
-#gg-2:checked ~ .gg-body .gg-res-2,
-#gg-3:checked ~ .gg-body .gg-res-3,
-#gg-4:checked ~ .gg-body .gg-res-4,
-#gg-5:checked ~ .gg-body .gg-res-5 {
-  display: block;
+#gg-1:checked ~ .gg-body label[for="gg-1"],
+#gg-2:checked ~ .gg-body label[for="gg-2"],
+#gg-3:checked ~ .gg-body label[for="gg-3"],
+#gg-4:checked ~ .gg-body label[for="gg-4"],
+#gg-5:checked ~ .gg-body label[for="gg-5"],
+#gg-6:checked ~ .gg-body label[for="gg-6"],
+#gg-7:checked ~ .gg-body label[for="gg-7"],
+#gg-8:checked ~ .gg-body label[for="gg-8"] {
+  background: #e8f0fe;
+  font-weight: 600;
+  color: #1a73e8;
 }
 
 .gg-res-url {
