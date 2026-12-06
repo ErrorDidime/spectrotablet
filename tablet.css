@@ -1857,17 +1857,19 @@
 
 .sms-tab {
   flex: 1;
-  padding: 9px 8px;
-  font-size: 12px;
+  padding: 9px 4px;
+  font-size: 11px;
   text-align: center;
   cursor: pointer;
   color: #9ca3af;
   border-bottom: 2px solid transparent;
+  box-sizing: border-box;
 }
 
 #sms-1:checked ~ .sms-contacts-bar label[for="sms-1"],
 #sms-2:checked ~ .sms-contacts-bar label[for="sms-2"],
-#sms-3:checked ~ .sms-contacts-bar label[for="sms-3"] {
+#sms-3:checked ~ .sms-contacts-bar label[for="sms-3"],
+#sms-4:checked ~ .sms-contacts-bar label[for="sms-4"] {
   color: #ffffff;
   font-weight: 700;
   border-bottom-color: #34d399;
@@ -1889,7 +1891,8 @@
 
 #sms-1:checked ~ .sms-thread-box .s-thread-1,
 #sms-2:checked ~ .sms-thread-box .s-thread-2,
-#sms-3:checked ~ .sms-thread-box .s-thread-3 {
+#sms-3:checked ~ .sms-thread-box .s-thread-3,
+#sms-4:checked ~ .sms-thread-box .s-thread-4 {
   display: flex;
 }
 
